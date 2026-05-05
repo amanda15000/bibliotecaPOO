@@ -18,3 +18,4 @@ boolean falso e verdairo
 encapsulamento
 herança abstração 
 polimorfismo
+... comparação fundi os dois
